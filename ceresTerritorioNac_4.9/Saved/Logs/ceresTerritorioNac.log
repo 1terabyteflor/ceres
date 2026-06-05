@@ -1,0 +1,381 @@
+﻿[2026.05.22-15.28.43:179][  0]Log file open, 05/22/26 12:28:43
+[2026.05.22-15.28.43:179][  0]LogInit:Display: Running engine for game: ceresTerritorioNac
+[2026.05.22-15.28.43:179][  0]LogInit:Display: RandInit(83812574) SRandInit(83812577).
+[2026.05.22-15.28.43:179][  0]LogTaskGraph: Started task graph with 4 named threads and 5 total threads.
+[2026.05.22-15.28.43:179][  0]LogStats: Stats thread started at 20.145911
+[2026.05.22-15.28.43:179][  0]LogInit: Version: 4.9.2-2707645+++depot+UE4-Releases+4.9
+[2026.05.22-15.28.43:179][  0]LogInit: API Version: 2672455
+[2026.05.22-15.28.43:179][  0]LogInit: Compiled (64-bit): Sep 28 2015 10:25:44
+[2026.05.22-15.28.43:179][  0]LogInit: Compiled with Visual C++: 18.00.21005.01
+[2026.05.22-15.28.43:179][  0]LogInit: Build Configuration: Development
+[2026.05.22-15.28.43:179][  0]LogInit: Branch Name: ++depot+UE4-Releases+4.9
+[2026.05.22-15.28.43:179][  0]LogInit: Command line:  
+[2026.05.22-15.28.43:179][  0]LogInit: Base directory: C:/Program Files/Epic Games/UE_4.9/Engine/Binaries/Win64/
+[2026.05.22-15.28.43:179][  0]LogInit: Rocket: 1
+[2026.05.22-15.28.43:219][  0]LogInit: Using libcurl 7.41.0
+[2026.05.22-15.28.43:219][  0]LogInit:  - built for x86_64-pc-win32
+[2026.05.22-15.28.43:219][  0]LogInit:  - supports SSL with WinSSL
+[2026.05.22-15.28.43:219][  0]LogInit:  - other features:
+[2026.05.22-15.28.43:219][  0]LogInit:      CURL_VERSION_SSL
+[2026.05.22-15.28.43:219][  0]LogInit:      CURL_VERSION_IPV6
+[2026.05.22-15.28.43:219][  0]LogInit:      CURL_VERSION_ASYNCHDNS
+[2026.05.22-15.28.43:219][  0]LogInit:      CURL_VERSION_LARGEFILE
+[2026.05.22-15.28.43:219][  0]LogInit:      CURL_VERSION_IDN
+[2026.05.22-15.28.43:221][  0]LogInit:  CurlRequestOptions (configurable via config and command line):
+[2026.05.22-15.28.43:221][  0]LogInit:  - bVerifyPeer = true  - Libcurl will verify peer certificate
+[2026.05.22-15.28.43:221][  0]LogInit:  - bUseHttpProxy = false  - Libcurl will NOT use HTTP proxy
+[2026.05.22-15.28.43:221][  0]LogInit:  - bDontReuseConnections = false  - Libcurl will reuse connections
+[2026.05.22-15.28.43:221][  0]LogInit:  - CertBundlePath = nullptr  - Libcurl will use whatever was configured at build time.
+[2026.05.22-15.28.43:270][  0]LogInit: Presizing for 0 objects not considered by GC, pre-allocating 0 bytes.
+[2026.05.22-15.28.43:315][  0]LogInit: Object subsystem initialized
+[2026.05.22-15.28.43:389][  0]LogInit: Selected Device Profile: [Windows]
+[2026.05.22-15.28.43:389][  0]LogInit: Applying CVar settings loaded from the selected device profile: [Windows]
+[2026.05.22-15.28.43:459][  0]LogInit: Computer: DESKTOP-8MM1F24
+[2026.05.22-15.28.43:459][  0]LogInit: User: Dell
+[2026.05.22-15.28.43:459][  0]LogInit: CPU Page size=4096, Cores=2
+[2026.05.22-15.28.43:459][  0]LogInit: High frequency timer resolution =10.000000 MHz
+[2026.05.22-15.28.43:461][  0]LogMemory: Memory total: Physical=7.9GB (8GB approx)
+[2026.05.22-15.28.43:462][  0]LogMemory: Platform Memory Stats for Windows
+[2026.05.22-15.28.43:462][  0]LogMemory: Process Physical Memory: 57.01 MB used, 57.01 MB peak
+[2026.05.22-15.28.43:462][  0]LogMemory: Process Virtual Memory: 57.31 MB used, 57.31 MB peak
+[2026.05.22-15.28.43:462][  0]LogMemory: Physical Memory: 7235.11 MB used, 8083.83 MB total
+[2026.05.22-15.28.43:462][  0]LogMemory: Virtual Memory: 4492.39 MB used, 134217728.00 MB total
+[2026.05.22-15.28.44:015][  0]LogTextLocalizationManager: No specific translations for ('es-ES') exist, so ('es') translations will be used.
+[2026.05.22-15.28.45:202][  0]LogD3D11RHI: Found D3D11 adapter 0: Intel(R) HD Graphics 520 (Feature Level 11_0)
+[2026.05.22-15.28.45:202][  0]LogD3D11RHI: Adapter has 128MB of dedicated video memory, 0MB of dedicated system memory, and 4041MB of shared system memory, 1 output[s]
+[2026.05.22-15.28.45:212][  0]LogD3D11RHI: Found D3D11 adapter 1: Microsoft Basic Render Driver (Feature Level 11_0)
+[2026.05.22-15.28.45:212][  0]LogD3D11RHI: Adapter has 0MB of dedicated video memory, 0MB of dedicated system memory, and 4041MB of shared system memory, 0 output[s]
+[2026.05.22-15.28.45:212][  0]LogD3D11RHI: Chosen D3D11 Adapter Id = 0
+[2026.05.22-15.28.45:223][  0]LogD3D11RHI: !Direct3DDevice
+[2026.05.22-15.28.45:224][  0]LogRHI: Texture pool is 1361 MB (70% of 1945 MB)
+[2026.05.22-15.28.45:303][  0]LogD3D11RHI: Async texture creation enabled
+[2026.05.22-15.28.45:427][  0]LogShaderCompilers: Guid format shader working directory is 15 characters bigger than the processId version (../../../../../../Users/Dell/Documents/Unreal Projects/ceresTerritorioNac 4.9/Intermediate/Shaders/WorkingDirectory/6420/).
+[2026.05.22-15.28.45:432][  0]LogShaderCompilers: Cleaned the shader compiler working directory '../../../../../../Users/Dell/Documents/Unreal Projects/ceresTerritorioNac 4.9/Intermediate/Shaders/tmp/EFC6515D41F3A38535EB608BB088A0F1/'.
+[2026.05.22-15.28.45:433][  0]LogShaderCompilers:Display: Using Local Shader Compiler.
+[2026.05.22-15.28.49:051][  0]LogTemp:Display: Loaded TP AllDesktopTargetPlatform
+[2026.05.22-15.28.49:098][  0]LogTemp:Display: Loaded TP WindowsClientTargetPlatform
+[2026.05.22-15.28.49:111][  0]LogTemp:Display: Loaded TP WindowsNoEditorTargetPlatform
+[2026.05.22-15.28.49:136][  0]LogTemp:Display: Loaded TP WindowsServerTargetPlatform
+[2026.05.22-15.28.49:161][  0]LogTemp:Display: Loaded TP WindowsTargetPlatform
+[2026.05.22-15.28.49:173][  0]LogTemp:Display: Loaded TP AndroidTargetPlatform
+[2026.05.22-15.28.49:181][  0]LogTemp:Display: Loaded TP Android_ASTCTargetPlatform
+[2026.05.22-15.28.49:189][  0]LogTemp:Display: Loaded TP Android_ATCTargetPlatform
+[2026.05.22-15.28.49:197][  0]LogTemp:Display: Loaded TP Android_DXTTargetPlatform
+[2026.05.22-15.28.49:205][  0]LogTemp:Display: Loaded TP Android_ETC1TargetPlatform
+[2026.05.22-15.28.49:214][  0]LogTemp:Display: Loaded TP Android_ETC2TargetPlatform
+[2026.05.22-15.28.49:224][  0]LogTemp:Display: Loaded TP Android_PVRTCTargetPlatform
+[2026.05.22-15.28.49:227][  0]LogTemp:Display: Loaded TP HTML5TargetPlatform
+[2026.05.22-15.28.49:262][  0]LogTemp:Display: Loaded TP IOSTargetPlatform
+[2026.05.22-15.28.49:269][  0]LogTemp:Display: Loaded TP LinuxNoEditorTargetPlatform
+[2026.05.22-15.28.49:277][  0]LogTemp:Display: Loaded TP LinuxServerTargetPlatform
+[2026.05.22-15.28.49:287][  0]LogTemp:Display: Loaded TP LinuxTargetPlatform
+[2026.05.22-15.28.49:287][  0]LogTargetPlatformManager:Display: Building Assets For Windows
+[2026.05.22-15.28.49:691][  0]LogDerivedDataCache:Display: Max Cache Size: 512 MB
+[2026.05.22-15.28.49:969][  0]LogDerivedDataCache: Loaded boot cache 0.28s 41MB C:/Users/Dell/AppData/Local/UnrealEngine/4.9/DerivedDataCache/Boot.ddc.
+[2026.05.22-15.28.49:969][  0]LogDerivedDataCache:Display: Loaded Boot cache: C:/Users/Dell/AppData/Local/UnrealEngine/4.9/DerivedDataCache/Boot.ddc
+[2026.05.22-15.28.49:969][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  Pak pak cache file ../../../../../../Users/Dell/Documents/Unreal Projects/ceresTerritorioNac 4.9/DerivedDataCache/DDC.ddp not found, will not use a pak cache.
+[2026.05.22-15.28.49:969][  0]LogDerivedDataCache: Unable to find inner node Pak for hierarchical cache Hierarchy.
+[2026.05.22-15.28.49:969][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  CompressedPak pak cache file ../../../../../../Users/Dell/Documents/Unreal Projects/ceresTerritorioNac 4.9/DerivedDataCache/Compressed.ddp not found, will not use a pak cache.
+[2026.05.22-15.28.49:969][  0]LogDerivedDataCache: Unable to find inner node CompressedPak for hierarchical cache Hierarchy.
+[2026.05.22-15.28.50:182][  0]LogDerivedDataCache:Display: Pak cache opened for reading ../../../Engine/DerivedDataCache/Compressed.ddp.
+[2026.05.22-15.28.50:198][  0]LogDerivedDataCache: Using Local data cache path C:/Users/Dell/AppData/Local/UnrealEngine/Common/DerivedDataCache: Writable
+[2026.05.22-15.28.52:638][  0]LogInit: Selected Device Profile: [Windows]
+[2026.05.22-15.28.52:693][  0]LogContentStreaming: Texture pool size is 0.000000MB
+[2026.05.22-15.28.53:261][  0]LogMeshUtilities: No automatic mesh reduction module available
+[2026.05.22-15.28.53:261][  0]LogMeshUtilities: No automatic mesh merging module available
+[2026.05.22-15.28.54:432][  0]LogInit: WinSock: version 1.1 (2.2), MaxSocks=32767, MaxUdp=65467
+[2026.05.22-15.29.01:344][  0]UdpMessaging: Initializing bridge on interface 0.0.0.0:0 to multicast group 230.0.0.1:6666.
+[2026.05.22-15.29.01:707][  0]LogAssetRegistry: FAssetRegistry took 0.0203 seconds to start up
+[2026.05.22-15.29.02:464][  0]SourceControl: Información El control de código fuente está desactivado
+[2026.05.22-15.29.02:467][  0]SourceControl: Información El control de código fuente está desactivado
+[2026.05.22-15.29.02:497][  0]SourceControl: Información El control de código fuente está desactivado
+[2026.05.22-15.29.02:526][  0]SourceControl: Información El control de código fuente está desactivado
+[2026.05.22-15.29.03:262][  0]LogLinker:Warning: Asset '../../../Engine/Plugins/Runtime/LeapMotionController/Content/LM_PassthroughMaterial.uasset' has been saved with empty engine version. The asset will be loaded but may be incompatible.
+[2026.05.22-15.29.03:573][  0]LogObj: 28361 objects as part of root set at end of initial load.
+[2026.05.22-15.29.03:573][  0]LogUObjectAllocator: 6038864 out of 0 bytes used by permanent object pool.
+[2026.05.22-15.29.03:792][  0]LogEngine: Initializing Engine...
+[2026.05.22-15.29.03:807][  0]LogHMD: Can't find Oculus library dev build: is proper Runtime installed? Version: 0.7.0.0
+[2026.05.22-15.29.03:834][  0]LogHMD: SteamVR failed to initialize.  Err: 110
+[2026.05.22-15.29.04:273][  0]LogAIModule: Creating AISystem for world NewWorld
+[2026.05.22-15.29.04:621][  0]LogInit: XAudio2 using 'Altavoces / Auriculares (Realtek Audio)' : 2 channels at 48 kHz using 32 bits per sample (channel mask 0x3)
+[2026.05.22-15.29.04:702][  0]LogInit: FAudioDevice initialized.
+[2026.05.22-15.29.04:725][  0]LogDerivedDataCache: Saved boot cache 0.02s 41MB C:/Users/Dell/AppData/Local/UnrealEngine/4.9/DerivedDataCache/Boot.ddc.
+[2026.05.22-15.29.04:732][  0]LogInit: Texture streaming: Enabled
+[2026.05.22-15.29.04:751][  0]LogAnalytics: Creating configured Analytics provider AnalyticsET
+[2026.05.22-15.29.04:751][  0]LogAnalytics: [UEEditor.Rocket.Release] APIServer = http://et2.epicgames.com/ET2/. AppVersion = 4.9.2-2707645+++depot+UE4-Releases+4.9
+[2026.05.22-15.29.04:751][  0]LogAnalytics: [UEEditor.Rocket.Release] SetUserId b08c98be87854f0f835081db8baf825d|7608e1775a8a48fda8082d37c9b5de93|752aaa19-955b-49d4-95a5-aafdad83deab
+[2026.05.22-15.29.04:754][  0]LogAnalytics: [UEEditor.Rocket.Release] AnalyticsET::StartSession
+[2026.05.22-15.29.05:295][  0]LogInit: Transaction tracking system initialized
+[2026.05.22-15.29.05:432][  0]BlueprintLog: New page: Cargar el editor
+[2026.05.22-15.29.07:954][  0]LocalizationService: Información Localization service is disabled
+[2026.05.22-15.29.08:714][  0]LogConsoleResponse:Display: 
+[2026.05.22-15.29.09:378][  0]LogCook:Display: Done creating registry. It took  0.00s.
+[2026.05.22-15.29.09:753][  0]LogFileCache: Scanning file cache for directory 'C:/Users/Dell/Documents/Unreal Projects/ceresTerritorioNac 4.9/Content/' took 0.04s
+[2026.05.22-15.29.09:753][  0]SourceControl: Información El control de código fuente está desactivado
+[2026.05.22-15.29.09:758][  0]Cmd: MAP LOAD FILE="../../../../../../Users/Dell/Documents/Unreal Projects/ceresTerritorioNac 4.9/Content/ThirdPersonBP/Maps/ThirdPersonExampleMap.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=3
+[2026.05.22-15.29.09:773][  0]LightingResults: New page: Diseñar la iluminación
+[2026.05.22-15.29.09:821][  0]MapCheck: New page: Revisión del mapa
+[2026.05.22-15.29.09:821][  0]LightingResults: New page: Diseñar la iluminación
+[2026.05.22-15.29.09:993][  0]LogParticles: Destroying 0 GPU particle simulations for FXSystem 0x0000026F5A8C6AC0
+[2026.05.22-15.29.13:409][  0]LogAIModule: Creating AISystem for world ThirdPersonExampleMap
+[2026.05.22-15.29.14:470][  0]LogEditorServer: Finished looking for orphan Actors (0.001 secs)
+[2026.05.22-15.29.14:540][  0]Cmd: MAP CHECKDEP NOCLEARLOG
+[2026.05.22-15.29.14:857][  0]MapCheck:Warning: Aviso ThirdPersonAnimBlueprint_C_0 ThirdPersonAnimBlueprint_C /Game/ThirdPersonBP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap:PersistentLevel.ThirdPersonCharacter_378.CharacterMesh0.ThirdPersonAnimBlueprint_C_0 : Externamente referenciado 
+[2026.05.22-15.29.14:857][  0]MapCheck:Warning: Aviso ThirdPersonAnimBlueprint_C_0 ThirdPersonAnimBlueprint_C /Game/ThirdPersonBP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap:PersistentLevel.ThirdPersonCharacter_378.CharacterMesh0.ThirdPersonAnimBlueprint_C_0 : Externamente referenciado 
+[2026.05.22-15.29.14:857][  0]MapCheck:Warning: Aviso ThirdPersonAnimBlueprint_C_0 ThirdPersonAnimBlueprint_C /Game/ThirdPersonBP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap:PersistentLevel.ThirdPersonCharacter_378.CharacterMesh0.ThirdPersonAnimBlueprint_C_0 : Externamente referenciado 
+[2026.05.22-15.29.14:857][  0]MapCheck:Warning: Aviso ThirdPersonAnimBlueprint_C_0 ThirdPersonAnimBlueprint_C /Game/ThirdPersonBP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap:PersistentLevel.ThirdPersonCharacter_378.CharacterMesh0.ThirdPersonAnimBlueprint_C_0 : Externamente referenciado 
+[2026.05.22-15.29.14:857][  0]MapCheck:Warning: Aviso ThirdPersonAnimBlueprint_C_0 ThirdPersonAnimBlueprint_C /Game/ThirdPersonBP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap:PersistentLevel.ThirdPersonCharacter_378.CharacterMesh0.ThirdPersonAnimBlueprint_C_0 : Externamente referenciado 
+[2026.05.22-15.29.14:857][  0]MapCheck:Warning: Aviso CharacterMesh0 SkeletalMeshComponent /Game/ThirdPersonBP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap:PersistentLevel.ThirdPersonCharacter_378.CharacterMesh0 : Externamente referenciado 
+[2026.05.22-15.29.14:857][  0]MapCheck:Warning: Aviso Landscape_0 Landscape /Game/ThirdPersonBP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap:PersistentLevel.Landscape_0 : Externamente referenciado 
+[2026.05.22-15.29.14:857][  0]MapCheck:Warning: Aviso AbstractNavData-Default AbstractNavData /Game/ThirdPersonBP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap:PersistentLevel.AbstractNavData-Default : Externamente referenciado 
+[2026.05.22-15.29.14:859][  0]MapCheck: Información Map check complete: 0 Error(s), 8 Warning(s), took 309,891ms to complete.
+[2026.05.22-15.29.14:909][  0]LogFileHelpers: Loading map 'ThirdPersonExampleMap' took 5.153
+[2026.05.22-15.29.16:363][  0]LogCollectionManager: Loaded 0 collections in 0.005223 seconds
+[2026.05.22-15.29.16:474][  0]LogFileCache: Scanning file cache for directory 'C:/Users/Dell/Documents/Unreal Projects/ceresTerritorioNac 4.9/Saved/Collections/' took 0.02s
+[2026.05.22-15.29.16:474][  0]LogFileCache: Scanning file cache for directory 'C:/Users/Dell/Documents/Unreal Projects/ceresTerritorioNac 4.9/Content/Developers/Dell/Collections/' took 0.01s
+[2026.05.22-15.29.16:474][  0]LogFileCache: Scanning file cache for directory 'C:/Users/Dell/Documents/Unreal Projects/ceresTerritorioNac 4.9/Content/Collections/' took 0.01s
+[2026.05.22-15.29.16:474][  0]LogContentBrowser: Native class hierarchy populated in 0.0372 seconds. Added 1867 classes and 333 folders.
+[2026.05.22-15.29.16:543][  0]LogCollectionManager: Rebuilt the GUID cache for 0 collections in 0.000008 seconds
+[2026.05.22-15.29.16:583][  0]LogContentBrowser: Native class hierarchy updated for 'WidgetCarousel' in 0.0017 seconds. Added 0 classes and 0 folders.
+[2026.05.22-15.29.17:355][  0]LogContentBrowser: Native class hierarchy updated for 'AddContentDialog' in 0.0009 seconds. Added 0 classes and 0 folders.
+[2026.05.22-15.29.17:411][  0]LogContentBrowser: Native class hierarchy updated for 'SceneOutliner' in 0.0006 seconds. Added 1 classes and 2 folders.
+[2026.05.22-15.29.17:855][  0]LogCrashTracker: Crashtracker disabled due to settings.
+[2026.05.22-15.29.17:960][  0]LogUObjectGlobals:Warning: Error al encontrar el objeto 'Class Ninguno.'
+[2026.05.22-15.29.18:109][  0]LogLoad: Full Startup: 55.93 seconds (BP compile: 0.40 seconds)
+[2026.05.22-15.29.18:650][  0]LogContentStreaming: Texture pool size now 400 MB
+[2026.05.22-15.29.19:044][  0]LogRenderer: Reallocating scene render targets to support 1416x628 (Frame:2).
+[2026.05.22-15.29.19:835][  1]Cmd: UpdateLandscapeEditorData -warnings
+[2026.05.22-15.29.22:256][  9]LogAssetRegistry: Asset discovery search completed in 20.5643 seconds
+[2026.05.22-15.29.22:262][  9]LogCollectionManager: Rebuilt the object cache for 0 collections in 0.000013 seconds (found 0 objects)
+[2026.05.22-15.29.22:262][  9]LogCollectionManager: Fixed up redirectors for 0 collections in 0.001457 seconds (updated 0 objects)
+[2026.05.22-15.29.37:015][253]LogBlueprintUserMessages: Early PlayInEditor Detection: Level '/Game/ThirdPersonBP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap:PersistentLevel' has LevelScriptBlueprint '/Game/ThirdPersonBP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap:PersistentLevel.ThirdPersonExampleMap' with GeneratedClass '/Game/ThirdPersonBP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap_C' with ClassGeneratedBy '/Game/ThirdPersonBP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap:PersistentLevel.ThirdPersonExampleMap'
+[2026.05.22-15.29.37:024][253]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.05.22-15.29.37:040][253]PIE: New page: Sesión PIE (reproducción en el editor): ThirdPersonExampleMap (22/5/2026 9:29:37)
+[2026.05.22-15.29.37:045][253]LogPlayLevel: Creating play world package: /Game/ThirdPersonBP/Maps/UEDPIE_0_ThirdPersonExampleMap
+[2026.05.22-15.29.37:492][253]LogPlayLevel: PIE: StaticDuplicateObject took: (0.443371s)
+[2026.05.22-15.29.37:602][253]LogAIModule: Creating AISystem for world ThirdPersonExampleMap
+[2026.05.22-15.29.37:621][253]LogPlayLevel: PIE: World Init took: (0.127633s)
+[2026.05.22-15.29.37:626][253]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPersonBP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap to /Game/ThirdPersonBP/Maps/UEDPIE_0_ThirdPersonExampleMap.ThirdPersonExampleMap (0.579615s)
+[2026.05.22-15.29.40:011][253]LogInit: XAudio2 using 'Altavoces / Auriculares (Realtek Audio)' : 2 channels at 48 kHz using 32 bits per sample (channel mask 0x3)
+[2026.05.22-15.29.40:061][253]LogInit: FAudioDevice initialized.
+[2026.05.22-15.29.40:319][253]LogWorld: Game class is 'ThirdPersonGameMode_C'
+[2026.05.22-15.29.40:578][253]LogWorld: Bringing World /Game/ThirdPersonBP/Maps/UEDPIE_0_ThirdPersonExampleMap.ThirdPersonExampleMap up for play (max tick rate 60) at 2026.05.22-12.29.40
+[2026.05.22-15.29.40:579][253]LogActor:Warning: GameSession /Game/ThirdPersonBP/Maps/UEDPIE_0_ThirdPersonExampleMap.ThirdPersonExampleMap:PersistentLevel.GameSession_0 has natively added scene component(s), but none of them were set as the actor's RootComponent - picking one arbitrarily
+[2026.05.22-15.29.40:583][253]LogActor:Warning: GameNetworkManager /Game/ThirdPersonBP/Maps/UEDPIE_0_ThirdPersonExampleMap.ThirdPersonExampleMap:PersistentLevel.GameNetworkManager_0 has natively added scene component(s), but none of them were set as the actor's RootComponent - picking one arbitrarily
+[2026.05.22-15.29.40:647][253]LogWorld: Bringing up level for play took: 0.244290
+[2026.05.22-15.29.40:746][253]PIE: Información Tiempo de inicio de la reproducción en el editor para  /Game/ThirdPersonBP/Maps/UEDPIE_0_ThirdPersonExampleMap 3,134
+[2026.05.22-15.29.40:751][253]LogBlueprintUserMessages: Late PlayInEditor Detection: Level '/Game/ThirdPersonBP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap:PersistentLevel' has LevelScriptBlueprint '/Game/ThirdPersonBP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap:PersistentLevel.ThirdPersonExampleMap' with GeneratedClass '/Game/ThirdPersonBP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap_C' with ClassGeneratedBy '/Game/ThirdPersonBP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap:PersistentLevel.ThirdPersonExampleMap'
+[2026.05.22-15.31.44:793][399]LogBlueprintUserMessages: Early EndPlayMap Detection: Level '/Game/ThirdPersonBP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap:PersistentLevel' has LevelScriptBlueprint '/Game/ThirdPersonBP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap:PersistentLevel.ThirdPersonExampleMap' with GeneratedClass '/Game/ThirdPersonBP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap_C' with ClassGeneratedBy '/Game/ThirdPersonBP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap:PersistentLevel.ThirdPersonExampleMap'
+[2026.05.22-15.31.45:172][399]LogBlueprintUserMessages: Late EndPlayMap Detection: Level '/Game/ThirdPersonBP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap:PersistentLevel' has LevelScriptBlueprint '/Game/ThirdPersonBP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap:PersistentLevel.ThirdPersonExampleMap' with GeneratedClass '/Game/ThirdPersonBP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap_C' with ClassGeneratedBy '/Game/ThirdPersonBP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap:PersistentLevel.ThirdPersonExampleMap'
+[2026.05.22-15.31.45:389][399]LogParticles: Destroying 0 GPU particle simulations for FXSystem 0x0000026F67DC0E00
+[2026.05.22-15.31.45:702][400]Cmd: QUIT_EDITOR
+[2026.05.22-15.31.47:748][400]LogWindowsTextInputMethodSystem:Display: IME system now deactivated.
+[2026.05.22-15.31.52:727][400]LogExit: Preparing to exit.
+[2026.05.22-15.32.11:275][400]LogExit: Editor shut down
+[2026.05.22-15.32.11:290][400]LogExit: Transaction tracking system shut down
+[2026.05.22-15.32.11:379][400]LogParticles: Destroying 0 GPU particle simulations for FXSystem 0x0000026F4CA43CE0
+[2026.05.22-15.32.11:388][400]LogParticles: Destroying 0 GPU particle simulations for FXSystem 0x0000026F67B36AC0
+[2026.05.22-15.32.11:391][400]LogParticles: Destroying 0 GPU particle simulations for FXSystem 0x0000026F67CA31A0
+[2026.05.22-15.32.11:391][400]LogParticles: Destroying 0 GPU particle simulations for FXSystem 0x0000026F73145C60
+[2026.05.22-15.32.12:525][400]LogExit: Object subsystem successfully closed.
+[2026.05.22-15.32.12:770][400]LogD3D11RHI: Shutdown
+[2026.05.22-15.32.12:771][400]LogD3D11RHI: CleanupD3DDevice
+[2026.05.22-15.32.13:163][400]LogD3D11RHI: ~FD3D11DynamicRHI
+[2026.05.22-15.32.13:656][400]LogModuleManager: Shutting down and abandoning module CrashTracker (197)
+[2026.05.22-15.32.13:659][400]LogModuleManager: Shutting down and abandoning module SceneOutliner (196)
+[2026.05.22-15.32.13:662][400]LogModuleManager: Shutting down and abandoning module SuperSearch (195)
+[2026.05.22-15.32.13:663][400]LogModuleManager: Shutting down and abandoning module WidgetCarousel (194)
+[2026.05.22-15.32.13:664][400]LogModuleManager: Shutting down and abandoning module AddContentDialog (193)
+[2026.05.22-15.32.13:714][400]LogModuleManager: Shutting down and abandoning module EditorWidgets (192)
+[2026.05.22-15.32.13:714][400]LogModuleManager: Shutting down and abandoning module CollectionManager (191)
+[2026.05.22-15.32.13:720][400]LogModuleManager: Shutting down and abandoning module StatsViewer (190)
+[2026.05.22-15.32.13:724][400]LogModuleManager: Shutting down and abandoning module FoliageEdit (189)
+[2026.05.22-15.32.13:726][400]LogModuleManager: Shutting down and abandoning module LandscapeEditor (188)
+[2026.05.22-15.32.13:740][400]LogModuleManager: Shutting down and abandoning module ActorPickerMode (187)
+[2026.05.22-15.32.13:740][400]LogModuleManager: Shutting down and abandoning module GeometryMode (186)
+[2026.05.22-15.32.13:741][400]LogModuleManager: Shutting down and abandoning module TextureAlignMode (185)
+[2026.05.22-15.32.13:741][400]LogModuleManager: Shutting down and abandoning module BspMode (184)
+[2026.05.22-15.32.13:742][400]LogModuleManager: Shutting down and abandoning module PlacementMode (183)
+[2026.05.22-15.32.13:742][400]LogModuleManager: Shutting down and abandoning module AutomationWorker (182)
+[2026.05.22-15.32.13:745][400]LogModuleManager: Shutting down and abandoning module CharacterAI (181)
+[2026.05.22-15.32.13:745][400]LogModuleManager: Shutting down and abandoning module SmartSnapping (180)
+[2026.05.22-15.32.13:745][400]LogModuleManager: Shutting down and abandoning module ViewportSnapping (179)
+[2026.05.22-15.32.13:745][400]LogModuleManager: Shutting down and abandoning module LogVisualizer (178)
+[2026.05.22-15.32.13:756][400]LogModuleManager: Shutting down and abandoning module GameProjectGeneration (177)
+[2026.05.22-15.32.13:759][400]LogModuleManager: Shutting down and abandoning module IntroTutorials (176)
+[2026.05.22-15.32.13:769][400]LogModuleManager: Shutting down and abandoning module EditorLiveStreaming (175)
+[2026.05.22-15.32.13:770][400]LogModuleManager: Shutting down and abandoning module IOSPlatformEditor (174)
+[2026.05.22-15.32.13:772][400]LogModuleManager: Shutting down and abandoning module HTML5PlatformEditor (173)
+[2026.05.22-15.32.13:772][400]LogModuleManager: Shutting down and abandoning module AndroidDeviceDetection (172)
+[2026.05.22-15.32.14:518][400]LogModuleManager: Shutting down and abandoning module AndroidPlatformEditor (171)
+[2026.05.22-15.32.14:518][400]LogModuleManager: Shutting down and abandoning module IOSRuntimeSettings (170)
+[2026.05.22-15.32.14:518][400]LogModuleManager: Shutting down and abandoning module AndroidRuntimeSettings (169)
+[2026.05.22-15.32.14:518][400]LogModuleManager: Shutting down and abandoning module MergeActors (168)
+[2026.05.22-15.32.14:570][400]LogModuleManager: Shutting down and abandoning module SizeMap (167)
+[2026.05.22-15.32.14:572][400]LogModuleManager: Shutting down and abandoning module TreeMap (166)
+[2026.05.22-15.32.14:609][400]LogModuleManager: Shutting down and abandoning module ReferenceViewer (165)
+[2026.05.22-15.32.14:620][400]LogModuleManager: Shutting down and abandoning module LocalizationService (164)
+[2026.05.22-15.32.14:659][400]LogModuleManager: Shutting down and abandoning module LocalizationDashboard (163)
+[2026.05.22-15.32.14:717][400]LogModuleManager: Shutting down and abandoning module HardwareTargeting (162)
+[2026.05.22-15.32.14:717][400]LogModuleManager: Shutting down and abandoning module DeviceProfileEditor (161)
+[2026.05.22-15.32.14:732][400]LogModuleManager: Shutting down and abandoning module UndoHistory (160)
+[2026.05.22-15.32.14:774][400]LogModuleManager: Shutting down and abandoning module GameplayTagsEditor (159)
+[2026.05.22-15.32.14:788][400]LogModuleManager: Shutting down and abandoning module UserFeedback (158)
+[2026.05.22-15.32.14:788][400]LogModuleManager: Shutting down and abandoning module XmlParser (157)
+[2026.05.22-15.32.14:842][400]LogModuleManager: Shutting down and abandoning module Blutility (156)
+[2026.05.22-15.32.14:842][400]LogModuleManager: Shutting down and abandoning module ProjectTargetPlatformEditor (155)
+[2026.05.22-15.32.14:902][400]LogModuleManager: Shutting down and abandoning module ProjectSettingsViewer (154)
+[2026.05.22-15.32.14:903][400]LogModuleManager: Shutting down and abandoning module InputBindingEditor (153)
+[2026.05.22-15.32.15:032][400]LogModuleManager: Shutting down and abandoning module EditorSettingsViewer (152)
+[2026.05.22-15.32.15:092][400]LogModuleManager: Shutting down and abandoning module SettingsEditor (151)
+[2026.05.22-15.32.15:245][400]LogModuleManager: Shutting down and abandoning module ProjectLauncher (150)
+[2026.05.22-15.32.15:292][400]LogModuleManager: Shutting down and abandoning module SessionFrontend (149)
+[2026.05.22-15.32.15:311][400]LogModuleManager: Shutting down and abandoning module ProfilerClient (148)
+[2026.05.22-15.32.15:339][400]LogModuleManager: Shutting down and abandoning module TargetDeviceServices (147)
+[2026.05.22-15.32.15:364][400]LogModuleManager: Shutting down and abandoning module DeviceManager (146)
+[2026.05.22-15.32.15:502][400]LogModuleManager: Shutting down and abandoning module AutomationController (145)
+[2026.05.22-15.32.15:597][400]LogModuleManager: Shutting down and abandoning module AutomationWindow (144)
+[2026.05.22-15.32.15:600][400]LogModuleManager: Shutting down and abandoning module Layers (143)
+[2026.05.22-15.32.15:681][400]LogModuleManager: Shutting down and abandoning module ComponentVisualizers (142)
+[2026.05.22-15.32.15:681][400]LogModuleManager: Shutting down and abandoning module DetailCustomizations (141)
+[2026.05.22-15.32.15:780][400]LogModuleManager: Shutting down and abandoning module PackagesDialog (140)
+[2026.05.22-15.32.15:829][400]LogModuleManager: Shutting down and abandoning module Persona (139)
+[2026.05.22-15.32.16:043][400]LogModuleManager: Shutting down and abandoning module Kismet (138)
+[2026.05.22-15.32.16:209][400]LogModuleManager: Shutting down and abandoning module GraphEditor (137)
+[2026.05.22-15.32.16:419][400]LogModuleManager: Shutting down and abandoning module ClassViewer (136)
+[2026.05.22-15.32.16:446][400]LogModuleManager: Shutting down and abandoning module Toolbox (135)
+[2026.05.22-15.32.16:483][400]LogModuleManager: Shutting down and abandoning module ModuleUI (134)
+[2026.05.22-15.32.16:487][400]LogModuleManager: Shutting down and abandoning module MovieSceneTools (133)
+[2026.05.22-15.32.16:638][400]LogModuleManager: Shutting down and abandoning module OutputLog (132)
+[2026.05.22-15.32.16:669][400]LogModuleManager: Shutting down and abandoning module GammaUI (131)
+[2026.05.22-15.32.16:677][400]LogModuleManager: Shutting down and abandoning module Documentation (130)
+[2026.05.22-15.32.16:689][400]LogModuleManager: Shutting down and abandoning module GameLiveStreaming (129)
+[2026.05.22-15.32.16:718][400]LogModuleManager: Shutting down and abandoning module StreamingPauseRendering (128)
+[2026.05.22-15.32.16:775][400]LogModuleManager: Shutting down and abandoning module AnalyticsET (127)
+[2026.05.22-15.32.16:775][400]LogModuleManager: Shutting down and abandoning module Analytics (126)
+[2026.05.22-15.32.16:801][400]LogModuleManager: Shutting down and abandoning module AITestSuite (125)
+[2026.05.22-15.32.16:808][400]LogModuleManager: Shutting down and abandoning module GameplayDebugger (124)
+[2026.05.22-15.32.16:808][400]LogModuleManager: Shutting down and abandoning module AIModule (123)
+[2026.05.22-15.32.16:832][400]LogModuleManager: Shutting down and abandoning module ProfilerService (122)
+[2026.05.22-15.32.17:005][400]LogModuleManager: Shutting down and abandoning module TaskGraph (121)
+[2026.05.22-15.32.17:079][400]LogModuleManager: Shutting down and abandoning module SlateRemote (120)
+[2026.05.22-15.32.17:088][400]LogModuleManager: Shutting down and abandoning module SteamVRController (119)
+[2026.05.22-15.32.17:088][400]LogModuleManager: Shutting down and abandoning module SteamVR (118)
+[2026.05.22-15.32.17:099][400]LogModuleManager: Shutting down and abandoning module ProceduralMeshComponent (117)
+[2026.05.22-15.32.17:099][400]LogModuleManager: Shutting down and abandoning module OculusRift (116)
+[2026.05.22-15.32.17:128][400]LogModuleManager: Shutting down and abandoning module OculusLibrary (115)
+[2026.05.22-15.32.17:128][400]LogModuleManager: Shutting down and abandoning module LeapMotionController (114)
+[2026.05.22-15.32.18:033][400]LogModuleManager: Shutting down and abandoning module CustomMeshComponent (113)
+[2026.05.22-15.32.18:033][400]LogModuleManager: Shutting down and abandoning module CableComponent (112)
+[2026.05.22-15.32.18:033][400]LogModuleManager: Shutting down and abandoning module ArchVisCharacter (111)
+[2026.05.22-15.32.18:033][400]LogModuleManager: Shutting down and abandoning module MessagingDebugger (110)
+[2026.05.22-15.32.18:230][400]LogModuleManager: Shutting down and abandoning module MediaPlayerEditor (109)
+[2026.05.22-15.32.18:309][400]LogModuleManager: Shutting down and abandoning module HTML5Networking (108)
+[2026.05.22-15.32.18:309][400]LogModuleManager: Shutting down and abandoning module SpeedTreeImporter (107)
+[2026.05.22-15.32.18:309][400]LogModuleManager: Shutting down and abandoning module PluginBrowser (106)
+[2026.05.22-15.32.18:396][400]LogModuleManager: Shutting down and abandoning module EpicSurvey (105)
+[2026.05.22-15.32.18:550][400]LogModuleManager: Shutting down and abandoning module DesktopPlatform (104)
+[2026.05.22-15.32.18:613][400]LogModuleManager: Shutting down and abandoning module VisualStudioSourceCodeAccess (103)
+[2026.05.22-15.32.18:690][400]LogModuleManager: Shutting down and abandoning module UObjectPlugin (102)
+[2026.05.22-15.32.18:690][400]LogModuleManager: Shutting down and abandoning module SubversionSourceControl (101)
+[2026.05.22-15.32.18:762][400]LogModuleManager: Shutting down and abandoning module PerforceSourceControl (100)
+[2026.05.22-15.32.18:768][400]LogModuleManager: Shutting down and abandoning module SourceControl (99)
+[2026.05.22-15.32.18:774][400]LogModuleManager: Shutting down and abandoning module GitSourceControl (98)
+[2026.05.22-15.32.18:778][400]LogModuleManager: Shutting down and abandoning module LightPropagationVolumeEditor (97)
+[2026.05.22-15.32.18:778][400]LogModuleManager: Shutting down and abandoning module PaperTiledImporter (96)
+[2026.05.22-15.32.18:779][400]LogModuleManager: Shutting down and abandoning module PaperSpriteSheetImporter (95)
+[2026.05.22-15.32.18:780][400]LogModuleManager: Shutting down and abandoning module MeshPaint (94)
+[2026.05.22-15.32.18:781][400]LogModuleManager: Shutting down and abandoning module SlateReflector (93)
+[2026.05.22-15.32.18:784][400]LogModuleManager: Shutting down and abandoning module HotReload (92)
+[2026.05.22-15.32.18:787][400]LogModuleManager: Shutting down and abandoning module MainFrame (91)
+[2026.05.22-15.32.18:790][400]LogModuleManager: Shutting down and abandoning module LevelEditor (90)
+[2026.05.22-15.32.18:812][400]LogModuleManager: Shutting down and abandoning module DirectoryWatcher (89)
+[2026.05.22-15.32.18:829][400]LogModuleManager: Shutting down and abandoning module AssetRegistry (88)
+[2026.05.22-15.32.21:428][400]LogModuleManager: Shutting down and abandoning module ContentBrowser (87)
+[2026.05.22-15.32.21:500][400]LogModuleManager: Shutting down and abandoning module Paper2DEditor (86)
+[2026.05.22-15.32.21:526][400]LogModuleManager: Shutting down and abandoning module UdpMessaging (85)
+[2026.05.22-15.32.21:655][400]LogModuleManager: Shutting down and abandoning module LightPropagationVolumeRuntime (84)
+[2026.05.22-15.32.21:655][400]LogModuleManager: Shutting down and abandoning module Paper2D (83)
+[2026.05.22-15.32.21:666][400]LogModuleManager: Shutting down and abandoning module WindowsMoviePlayer (82)
+[2026.05.22-15.32.21:943][400]LogModuleManager: Shutting down and abandoning module Media (81)
+[2026.05.22-15.32.21:976][400]LogModuleManager: Shutting down and abandoning module WmfMedia (80)
+[2026.05.22-15.32.22:134][400]LogModuleManager: Shutting down and abandoning module OnlineBlueprintSupport (79)
+[2026.05.22-15.32.22:134][400]LogModuleManager: Shutting down and abandoning module GameplayTasksEditor (78)
+[2026.05.22-15.32.22:134][400]LogModuleManager: Shutting down and abandoning module PropertyEditor (77)
+[2026.05.22-15.32.22:312][400]LogModuleManager: Shutting down and abandoning module BehaviorTreeEditor (76)
+[2026.05.22-15.32.22:339][400]LogModuleManager: Shutting down and abandoning module FunctionalTesting (75)
+[2026.05.22-15.32.22:380][400]LogModuleManager: Shutting down and abandoning module CollisionAnalyzer (74)
+[2026.05.22-15.32.22:453][400]LogModuleManager: Shutting down and abandoning module WorkspaceMenuStructure (73)
+[2026.05.22-15.32.22:546][400]LogModuleManager: Shutting down and abandoning module MessageLog (72)
+[2026.05.22-15.32.22:578][400]LogModuleManager: Shutting down and abandoning module Sequencer (71)
+[2026.05.22-15.32.22:736][400]LogModuleManager: Shutting down and abandoning module AssetTools (70)
+[2026.05.22-15.32.22:915][400]LogModuleManager: Shutting down and abandoning module UMGEditor (69)
+[2026.05.22-15.32.22:997][400]LogModuleManager: Shutting down and abandoning module UMG (68)
+[2026.05.22-15.32.22:997][400]LogModuleManager: Shutting down and abandoning module Slate (67)
+[2026.05.22-15.32.22:997][400]LogModuleManager: Shutting down and abandoning module EditorStyle (66)
+[2026.05.22-15.32.23:776][400]LogModuleManager: Shutting down and abandoning module SessionServices (65)
+[2026.05.22-15.32.23:776][400]LogModuleManager: Shutting down and abandoning module SourceCodeAccess (64)
+[2026.05.22-15.32.23:804][400]LogModuleManager: Shutting down and abandoning module HeadMountedDisplay (63)
+[2026.05.22-15.32.23:804][400]LogModuleManager: Shutting down and abandoning module XAudio2 (62)
+[2026.05.22-15.32.23:816][400]LogModuleManager: Shutting down and abandoning module Networking (60)
+[2026.05.22-15.32.23:837][400]LogModuleManager: Shutting down and abandoning module Core (59)
+[2026.05.22-15.32.23:845][400]LogModuleManager: Shutting down and abandoning module KismetCompiler (58)
+[2026.05.22-15.32.23:882][400]LogModuleManager: Shutting down and abandoning module PhysXFormats (57)
+[2026.05.22-15.32.23:913][400]LogModuleManager: Shutting down and abandoning module MeshUtilities (56)
+[2026.05.22-15.32.23:956][400]LogModuleManager: Shutting down and abandoning module CookingStats (55)
+[2026.05.22-15.32.24:138][400]LogModuleManager: Shutting down and abandoning module DerivedDataCache (54)
+[2026.05.22-15.32.24:353][400]LogDerivedDataCache: Shutdown
+[2026.05.22-15.32.24:353][400]LogModuleManager: Shutting down and abandoning module ShaderFormatOpenGL (53)
+[2026.05.22-15.32.24:376][400]LogModuleManager: Shutting down and abandoning module ShaderFormatD3D (52)
+[2026.05.22-15.32.24:385][400]LogModuleManager: Shutting down and abandoning module MetalShaderFormat (51)
+[2026.05.22-15.32.24:445][400]LogModuleManager: Shutting down and abandoning module TextureFormatUncompressed (50)
+[2026.05.22-15.32.24:470][400]LogModuleManager: Shutting down and abandoning module TextureFormatPVR (49)
+[2026.05.22-15.32.24:488][400]LogModuleManager: Shutting down and abandoning module TextureFormatIntelISPCTexComp (48)
+[2026.05.22-15.32.24:517][400]LogModuleManager: Shutting down and abandoning module TextureFormatDXT (47)
+[2026.05.22-15.32.24:541][400]LogModuleManager: Shutting down and abandoning module ImageWrapper (46)
+[2026.05.22-15.32.24:541][400]LogModuleManager: Shutting down and abandoning module TextureFormatASTC (45)
+[2026.05.22-15.32.24:572][400]LogModuleManager: Shutting down and abandoning module TextureFormatAndroid (44)
+[2026.05.22-15.32.24:610][400]LogModuleManager: Shutting down and abandoning module AudioFormatOpus (43)
+[2026.05.22-15.32.24:648][400]LogModuleManager: Shutting down and abandoning module AudioFormatOgg (42)
+[2026.05.22-15.32.24:661][400]LogModuleManager: Shutting down and abandoning module AudioFormatADPCM (41)
+[2026.05.22-15.32.24:680][400]LogModuleManager: Shutting down and abandoning module LinuxTargetPlatform (40)
+[2026.05.22-15.32.24:730][400]LogModuleManager: Shutting down and abandoning module LinuxServerTargetPlatform (39)
+[2026.05.22-15.32.24:776][400]LogModuleManager: Shutting down and abandoning module LinuxNoEditorTargetPlatform (38)
+[2026.05.22-15.32.24:780][400]LogModuleManager: Shutting down and abandoning module Messaging (37)
+[2026.05.22-15.32.24:780][400]LogModuleManager: Shutting down and abandoning module IOSTargetPlatform (36)
+[2026.05.22-15.32.24:791][400]LogModuleManager: Shutting down and abandoning module HTML5TargetPlatform (35)
+[2026.05.22-15.32.24:803][400]LogModuleManager: Shutting down and abandoning module Android_PVRTCTargetPlatform (34)
+[2026.05.22-15.32.24:820][400]LogModuleManager: Shutting down and abandoning module Android_ETC2TargetPlatform (33)
+[2026.05.22-15.32.24:826][400]LogModuleManager: Shutting down and abandoning module Android_ETC1TargetPlatform (32)
+[2026.05.22-15.32.24:828][400]LogModuleManager: Shutting down and abandoning module Android_DXTTargetPlatform (31)
+[2026.05.22-15.32.24:833][400]LogModuleManager: Shutting down and abandoning module Android_ATCTargetPlatform (30)
+[2026.05.22-15.32.24:863][400]LogModuleManager: Shutting down and abandoning module Android_ASTCTargetPlatform (29)
+[2026.05.22-15.32.24:871][400]LogModuleManager: Shutting down and abandoning module AndroidTargetPlatform (28)
+[2026.05.22-15.32.24:887][400]LogModuleManager: Shutting down and abandoning module WindowsTargetPlatform (27)
+[2026.05.22-15.32.24:905][400]LogModuleManager: Shutting down and abandoning module WindowsServerTargetPlatform (26)
+[2026.05.22-15.32.24:908][400]LogModuleManager: Shutting down and abandoning module WindowsNoEditorTargetPlatform (25)
+[2026.05.22-15.32.24:922][400]LogModuleManager: Shutting down and abandoning module WindowsClientTargetPlatform (24)
+[2026.05.22-15.32.24:949][400]LogModuleManager: Shutting down and abandoning module AllDesktopTargetPlatform (23)
+[2026.05.22-15.32.24:965][400]LogModuleManager: Shutting down and abandoning module TargetPlatform (22)
+[2026.05.22-15.32.25:001][400]LogModuleManager: Shutting down and abandoning module InputCore (21)
+[2026.05.22-15.32.25:012][400]LogModuleManager: Shutting down and abandoning module Settings (20)
+[2026.05.22-15.32.25:036][400]LogModuleManager: Shutting down and abandoning module OnlineSubsystem (18)
+[2026.05.22-15.32.25:041][400]LogModuleManager: Shutting down and abandoning module HTTP (17)
+[2026.05.22-15.32.29:220][400]LogModuleManager: Shutting down and abandoning module XMPP (16)
+[2026.05.22-15.32.29:370][400]LogModuleManager: Shutting down and abandoning module ExampleDeviceProfileSelector (15)
+[2026.05.22-15.32.29:388][400]LogModuleManager: Shutting down and abandoning module TextureCompressor (14)
+[2026.05.22-15.32.29:435][400]LogModuleManager: Shutting down and abandoning module ShaderCore (13)
+[2026.05.22-15.32.29:435][400]LogModuleManager: Shutting down and abandoning module Landscape (12)
+[2026.05.22-15.32.29:437][400]LogModuleManager: Shutting down and abandoning module SlateRHIRenderer (11)
+[2026.05.22-15.32.29:688][400]LogModuleManager: Shutting down and abandoning module OpenGLDrv (10)
+[2026.05.22-15.32.29:708][400]LogModuleManager: Shutting down and abandoning module D3D11RHI (9)
+[2026.05.22-15.32.29:708][400]LogModuleManager: Shutting down and abandoning module AnimGraphRuntime (8)
+[2026.05.22-15.32.29:708][400]LogModuleManager: Shutting down and abandoning module Renderer (7)
+[2026.05.22-15.32.29:708][400]LogModuleManager: Shutting down and abandoning module Engine (6)
+[2026.05.22-15.32.29:711][400]LogModuleManager: Shutting down and abandoning module CoreUObject (5)
+[2026.05.22-15.32.29:711][400]LogModuleManager: Shutting down and abandoning module NetworkFile (4)
+[2026.05.22-15.32.29:712][400]LogModuleManager: Shutting down and abandoning module StreamingFile (3)
+[2026.05.22-15.32.29:716][400]LogModuleManager: Shutting down and abandoning module SandboxFile (2)
+[2026.05.22-15.32.29:751][400]LogModuleManager: Shutting down and abandoning module PakFile (1)
+[2026.05.22-15.32.29:870][400]LogExit: Exiting.
+[2026.05.22-15.32.30:362][400]Log file closed, 05/22/26 12:32:30

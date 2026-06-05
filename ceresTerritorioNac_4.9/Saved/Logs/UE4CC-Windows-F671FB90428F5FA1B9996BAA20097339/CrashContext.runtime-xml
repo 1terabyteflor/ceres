@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FGenericCrashContext>
+<RuntimeProperties>
+<Version>1</Version>
+<ProcessId>7824</ProcessId>
+<IsInternalBuild>0</IsInternalBuild>
+<IsPerforceBuild>0</IsPerforceBuild>
+<IsSourceDistribution>0</IsSourceDistribution>
+<GameName>ceresTerritorioNac</GameName>
+<ExecutableName>UE4Editor</ExecutableName>
+<BuildConfiguration>Development</BuildConfiguration>
+<PlatformName>Windows</PlatformName>
+<PlatformNameIni>Windows</PlatformNameIni>
+<EngineMode>Editor</EngineMode>
+<EngineVersion>4.9.2-2707645+++depot+UE4-Releases+4.9</EngineVersion>
+<CommandLine>-AUTH_LOGIN=unused -AUTH_PASSWORD=e9852f773d254e078be453425daaef67 -AUTH_TYPE=exchangecode -epicapp=UE_4.9 -epicenv=Prod -EpicPortal -epicusername="lorene-games" -epicuserid=7608e1775a8a48fda8082d37c9b5de93 -epiclocale=es-ES -epicsandboxid=ue</CommandLine>
+<LanguageLCID>3082</LanguageLCID>
+<DefaultLocale>es_ES</DefaultLocale>
+<IsUE4Release>1</IsUE4Release>
+<UserName></UserName>
+<BaseDir>C:/Program Files/Epic Games/UE_4.9/Engine/Binaries/Win64/</BaseDir>
+<RootDir>C:/Program Files/Epic Games/UE_4.9/</RootDir>
+<MachineId>B08C98BE87854F0F835081DB8BAF825D</MachineId>
+<EpicAccountId>7608e1775a8a48fda8082d37c9b5de93</EpicAccountId>
+<CallStack></CallStack>
+<SourceContext></SourceContext>
+<UserDescription></UserDescription>
+<ErrorMessage>Fatal error: [File:D:\BuildFarm\buildmachine_++depot+UE4-Releases+4.9\Engine\Source\Runtime\CoreUObject\Private\UObject\UObjectGlobals.cpp] [Line: 1906] 
+Objects have the same fully qualified name but different paths.
+	New Object: SphereComponent /Game/CAMPO.CAMPO_C.Sphere_GEN_VARIABLE
+	Existing Object: StaticMeshComponent /Game/CAMPO.CAMPO_C:Sphere_GEN_VARIABLE
+</ErrorMessage>
+<MiscNumberOfCores>2</MiscNumberOfCores>
+<MiscNumberOfCoresIncludingHyperthreads>4</MiscNumberOfCoresIncludingHyperthreads>
+<MiscIs64bitOperatingSystem>1</MiscIs64bitOperatingSystem>
+<MiscCPUVendor>GenuineIntel</MiscCPUVendor>
+<MiscCPUBrand>Intel(R) Core(TM) i5-6200U CPU @ 2.30GHz</MiscCPUBrand>
+<MiscPrimaryGPUBrand>Intel(R) HD Graphics 520</MiscPrimaryGPUBrand>
+<MiscOSVersionMajor>Windows 10</MiscOSVersionMajor>
+<MiscOSVersionMinor></MiscOSVersionMinor>
+<CrashDumpMode>0</CrashDumpMode>
+<MemoryStatsTotalPhysical>8476508160</MemoryStatsTotalPhysical>
+<MemoryStatsTotalVirtual>140737488224256</MemoryStatsTotalVirtual>
+<MemoryStatsPageSize>4096</MemoryStatsPageSize>
+<MemoryStatsTotalPhysicalGB>8</MemoryStatsTotalPhysicalGB>
+<MemoryStatsAvailablePhysical>1161916416</MemoryStatsAvailablePhysical>
+<MemoryStatsAvailableVirtual>140730771632128</MemoryStatsAvailableVirtual>
+<MemoryStatsUsedPhysical>1077846016</MemoryStatsUsedPhysical>
+<MemoryStatsPeakUsedPhysical>1093271552</MemoryStatsPeakUsedPhysical>
+<MemoryStatsUsedVirtual>1605660672</MemoryStatsUsedVirtual>
+<MemoryStatsPeakUsedVirtual>1613889536</MemoryStatsPeakUsedVirtual>
+<MemoryStatsbIsOOM>0</MemoryStatsbIsOOM>
+<MemoryStatsOOMAllocationSize>0</MemoryStatsOOMAllocationSize>
+<MemoryStatsOOMAllocationAlignment>0</MemoryStatsOOMAllocationAlignment>
+</RuntimeProperties>
+<PlatformProperties>
+<PlatformIsRunningWindows>1</PlatformIsRunningWindows>
+</PlatformProperties>
+</FGenericCrashContext>
